@@ -1,0 +1,437 @@
+﻿First read of Daniel van Strien's tutorial. Computer Vision for the Humanities, an Introduction to Deep Learning for Image Classification.
+* Computer Vision can be used in order to identify people, animals, etc. with image processing technology.
+* The two-part lesson is used in order to see how historical visual images can be used in new ways. Such as identifying the contents of an image and classifying them according to a particular category.
+* Computer vision techniques can shed light on certain parts of a visual corpus, but misidentify or misclassify others.
+Lesson aims
+* Provide an intro to "deep learning" based computer vision methods for humanities research
+Suggested Prior Skills to have
+   * They assume that there is a familiarity with Python, in particular, knowing how to use variables, indexing, and having some familiarity with using external libraries.
+
+   * They assume familiarity with Jupyter notebooks, knowing how to run code. There's an additional tutorial on how to use Jupyter notebooks.
+
+   * They recommend running the code with an accompanying Jupyter Notebook via Google Colab.
+
+   *    * They also recommend using a cloud set up instead of running things locally.
+-Downloading the proper software drivers can be very time consuming.
+-The code works better with a certain GPU
+GPUS are better than CPU
+
+   * Use google collabo and select T4 GPU.
+
+Since the tutorial recommends using the cloud setup via Google Colab I will do that instead of doing it locally. Not worth it, I can use it on my PC since it has a solid GPU, but I would rather not install all of the needed drivers to run the program.recommend
+      * In the example given in the tutorial they will be building a model that sorts images into two categories based on labeling training data.
+
+      * In this case it will be classifying data using historical newspapers.
+
+      * The tutorial uses data that is from The Newspaper Navigator data, that was created using an object detection deep learning model.
+
+      * In the classification, we will be using sample images covering 1880-5.
+
+      * Introduction to the fastai Library, it is a Python library for deep learning, "which provides practitioners with high-level components that can quickly and easily provide state-of-the-art results in standard deep learning domains, and provides researchers with low-level components that can be mixed and matched to build new approaches" it was developed by fast.ai which is a non-profit AI research group.
+
+      * It's used in the tutorial. I'm not too sure what tHero think when it comes to AI.
+Why it was chosen
+
+      * It focuses on making deep learning accessible, with the design for the library's API.
+
+      * It facilitates techniques without using a large amount of data.
+
+      * Many best practices are implemented as defaults.
+
+      * Depending on the different levels at which you can interact with the library, to change lower level details. And simple code.
+
+      * Creating an Image Classifier in fastai.
+Load the data, create a model and train the model.
+
+      * We need to use vision.all because we are working on a computer vision task. Also fastai.vision.all
+
+      * We also need to import Matplotlib, to use a different style using the Style.use method.
+
+%matplotlib inline
+import matplotlib.pyplot as plt
+plt.style.use('seaborn-v0_8')
+The code that is used for that.
+Next is loading the data. for file:
+kyu_joplin_ver01_data_sn84037890_00175045338_1900060601_0108
+In the provided example we have to use Imagedatalaoders.from_csv which means that it will load the data from a CSV file.
+We then have to create a variable ad_data, which is used to store the parameters of the loaded data.
+It is important to make sure that the data is showing by using show_batch, which will shroud the data and associated label.
+Training the model
+         * We have to train the models to allow the computer to correctly predict the labels for the data. Learn.fine_tune(5)
+
+         * When this method is run, you will see a progress bar that shows how long for the model to be trained
+
+**Indepth guide to Computer Vision using Deep Learning
+            * This digs deeper into the steps involved.
+            * After collecting the images that will be used, we have to create labels for the data
+            * The data can now be used for interpretative activities.
+Training a model in depth
+            * The author notes that when training a model, you do not need huge amounts of data like some people say in order to use the program for training a model.
+            * For this, we have to prepare mini-batches. Split the data into batches; when using a GPU, data is loaded into the vidmem one batch at a time. GPU is always quicker than a CPU.
+Next we create a model.
+            * A useful tool for helping with the development of an intuition is TensorFlow Playground.
+
+            * Make sure to use the suggested experiments.
+
+            * If something breaks, the author states that it is easy to get back to the original notebook.
+
+INTRODUCTION TO JUPYTER NOTEBOOKS
+ Quinn Dombrowski
+               * Jupyter notebooks have been replacing many of the other things like Microsoft Word.
+
+               * The main use of them is to provide a more accessible interface for code used in digitally supported research pedagogy.
+
+               * The main goals of the tutorial are to use jupyter notebooks, how to install and configure. As well as explain why they can be useful tools.
+
+               * "Literate programming tools are used to generate two outputs from the literate program: “tangled” code that can be executed by the computer, and “woven” formatted documentation"
+
+Installing Jupyter notebooks.
+                  * The easiest way to install is to use Anaconda, which is a free open source distribution of Python and R that has many packages.
+                  * For this you have to go to the Anaconda website and install it. it is 3 gb which is a lot, also a lot of AI here
+                  * Overall about 7 GB
+                  * Anaconda can take a little bit to install since it is a long install process.
+                  * I needed to install it as a path variable which I don't think I did, so I may need to reinstall CONTINUE ON THIS STEP TMR
+                  * Next you can open Jupyter Notebook in the applications in Anaconda
+You need a .ipynb file, if you try to open it will show up as a JSON file
+                  * It's good to make a new folder in order not to clutter the files.
+Next is to upload example data; in this tutorial, it is from Harry Potter fan fiction.
+Download the file. And then, in the top right, we have to upload the CSV file.
+                     * Next, we have to upload the given code into the next section.
+
+                     * After going through and adding the code to uninstall, we have to make sure that the path variable is added. This is not recommended since it can conflict with other apps.
+
+                     * After setting up anaconda the next step is to open a Jupyter notebook, and to upload the example CSV file that's provided.
+
+                     * For this we have to go to the upload button on the top right corner
+
+                     * Then we have to create a new notebook, specifically for python 3, which will open a new tab. We need to use the markdown format.
+
+                     * There's a drop down that needs to be switched from "code" to markdown.
+
+# Fanfic date conversion
+Converting published & updated dates for Italian fanfic into days of the week.
+We have to paste this for the title description of the notebook
+                        * Ctrl Z will undo any changes
+
+                        * After we get a general gist of Python, we have to import datetime using a code cell. We need to import the CSV file as well.
+
+                        * For this, we have to create a new code cell and then use the import datetime and import csv code.
+
+                        * We then have to use the code provided.
+
+                        * If we use this code, an error statement will be dropped because we used the import code beforehand. I think Quinn would have said this beforehand.
+
+                        * The author mentions that if there is a ** in the bracket instead of a number, it means the code is still running and can take some time to finish.
+
+                        * We then have to add import dateutil
+
+                        * Make sure to run the markdowns because they clean up the words.
+
+                        * I don't think my laptop is powerful enough to handle the specific code.
+
+                        * I have to stop the tutorial there because my laptop cannot handle it. I could try it on my PC, but I don't have a lot of storage.
+
+Image Processing tutorial second read-through + application.
+                           * The tutorial recommends using Jupyter on Google Colab
+
+                           * Once you are on the google collabo, you should save your own copy in order to have it in your google drive.
+
+                           * In order to make sure that the proper power is used, go to Runtime and change the runtime settings to T4 GPU; this allows for GPU acceleration.
+
+                           * Also, make sure that you don't do this for the first file because Google only allows you to do one session of this at a time
+
+                           * .MAKE SURE TO TERMINATE YOUR SESSION ONCE YOU ARE DONE SO YOU DON'T USE UP YOUR TIME. This can be done in runtime, then manage sessions.
+
+                           * They note that machine learning aims to allow computers to learn from data instead of being programmed to do something. Similar to AI?
+
+                           * An example of this is spam or not spam emails. This creates an algorithm.
+
+                           * The next main step is to train our image classification model.
+
+                           * In this example they use Historical newspapers.
+
+                           * It comes from the Library of Congress Chronicling America.
+
+                           * There are some errors since it's created with a machine, we have to accept it as imperfect.
+
+Creating an image classifier in fast.ai
+                              * We have to import fast.ai.vison all imports to collab.
+                              * Next we have to import Matplotlib, which creates visualizations in python. The style.use method.
+This is what is happening to the Loading the Data section
+"There are various ways in which we could load this type of data using fastai. In this example we’ll use ImageDataLoaders.from_csv. As the name suggests the from_csv method of ImagDataLoaders loads data from a CSV file. We need to tell fastai a few things about how to load the data to use this method:
+                              * The path to the folder where images and CSV file are stored
+                              * The columns in the CSV file which contain the labels
+                              * One ‘item transform’ Resize() to resize all the images to a standard size
+We’ll create a variable ad_data which will be used to store the parameters for how to load this data:"
+When then after loading the data have to create and then train the model.
+                              * Note that training the model can take a while, so sit back and grab a coffee. It took like 20 mins
+
+                              * This is the end of part one in the collab.
+
+                              * When you run the data, you will see the information about the model, such as the train loss valid loss and accuracy, it may be slightly different from the tutorial when you do it.
+
+The authors lays out each step of what is happening when you train a model.
+                                 1. A model is passed data and labels, one batch at a time. Each time an entire dataset has been passed through a model is known as an ‘epoch’. The number of epochs used to train a model is one of the variables that you will need to control.
+                                 2. The model makes predictions for these labels based on the given inputs, using a set of internal weights. In this CNN model, the weights are contained within the layers of the CNN.
+                                 3. The model calculates how wrong the predictions are, by comparing the predictions to the actual labels. A ‘loss function’ is used to calculate how ‘wrong’ the model was in its predictions.
+                                 4. The model changes internal parameters to try to do better next time. The loss function from the previous step returns a ‘loss value’, often just referred to as the ‘loss’, which is used by the model to update the weights.
+Transfer learning
+                                 * The first epoch was training the final layers of the model, so we have to train the lower layers. We can do transfer learning in fastai.
+                                 * In this it uses weights that a model previously learned to a new task.
+Why does transfer learning help?
+                                 * transfer learning = using a model trained on one task for a new task*
+                                 * Being able to start with a model that is already capable of detecting features will help detect features which are important for the new task at hand.
+                                 * When we use fast AI, it uses the previous model as the body of the model. Then deeper layers are added, which is known as the model's "head"
+Next is to try the suggested experiments.
+First: change the size of the input defined in the resize item transform in the image data loaders
+When going through and attempting to change the size it gave me an error stating that the ImageDataLoaders is not defined, so I have to go back because fastai is not installed.
+When you create a copy you have to make sure to run all of the code line by line again.
+I did this by changing the size to 1000x1000 pixels which I think worked
+Second: change the model in the vision_learner section from resnet18 to resnet34. This then changes the .pth file that is used.
+Third: an experiment is to change the 'metrics' defined in the vision learner. The fastai ones are in the document.
+I tried one and it did not work.
+I accidently crashed my session by using that metric, whoopise
+________________
+
+
+The error that occurred was that "vision_learner is not defined" it recommended that I go through and change the code on the installation of fastai and to remove version 2.7.9, I'm assuming it's outdated.
+Nope it lied to me,
+Nevermind user error, I need to make sure to run all of the code again
+It crashed again because I forgot to switch to GPU T4 and it was using CPU
+                                 * MAKE SURE TO DO THIS AT THE BEGINNING, IF YOU DON'T IT WILL MAKE YOU RESET THE ENTIRE PROCESS, MEANING YOU HAVE TO RUN ALL OF THE CODE AGAIN, A LOT OF TIME
+                                 * After 30 minutes of it not running the code I decided to make a new copy with the new code which worked.
+                                 * Now I have to run all of the code again
+________________
+
+
+First, second experiments done again; time to retry experiment 3
+The third one failed since the experiment ran out of memory. So I will try this again while making the images smaller
+I now successfully ran the code, and now the metric is the error_rate!
+For the final experiment, I have to change the number of epochs in the learn.fine_tune (5), for this I changed it to 7
+Boom, that's part one complete.
+Also, even at 128x128 pixels per image, it ended up using 13 gigs of GPU memory.
+________________
+
+
+Tutorial part 2 read through and info
+                                 * When it comes to training a model regarding machine learning, there is a pipeline.
+                                 * First is the Data Preparation: Sampling -> Labels -> Annotation
+                                 * Second is Deep Learning: Training Data -> Model -> Predictions
+                                 * Third is Analysis: Metrics -> interpretation
+                                 * They all feed into one another
+The Data.
+                                 * This dataset that we are working with is the Newspaper Navigator dataset, from 1895-1920, so we are increasing our dataset. Put in slides
+
+                                 * It's important to note that we need to know the data that we are working with. In this case, the newspaper navigator is predicted by a machine learning model and therefore is going to contain several errors. For this, they share an average precision metric on each category.
+
+                                 * The errors will be missed by the model.
+
+Classifying the model
+                                    * Label annotations have to be added to the model.
+
+                                    * Some models that apply labels instead of performing classifications can have some advantage over the pre-established labels.
+
+                                    * In this case (as shown in the slides), a classification system would be for example, if you are sorting family photos, it would be sorting them into whether or not they are black and white or colour.
+
+                                    * Labeling, on the other hand, would be if you are trying to find particular photos with certain family members. You can do this by labelling or "tagging" each family member who appears in the photos. This would be a multi-label classification model.
+
+                                    * Finally, when you approach this you need to choose for your own research whether or not you want to have a model that labels or classification model (have in slides)
+
+Looking More Closely at the Data
+Also, I should note that the only major downside to Google Colab is that unless you pay, you have very limited access to how long your session can run. If you run out, you have to reset the whole process.
+Tutorial p2 experiment/process
+                                       * We have to load the data into a pandas DataFrame, which is a Python library that is useful for spreadsheets like Excel. The authors note that they don't get into the nitty-gritty of pandas.
+
+                                       * Import pandas
+
+                                       * After this we have to import Matplotlib again, in this case we are telling it to use a different style.use method. Mainly preference-based. Since Seaborn is easy to read.
+
+                                       * Next, for this, we can look at the data frame using df = pd.read_csv, etc. Because this is a Jupyter Notebook, we do not have to use print in order to display variables **
+Also df = dataframe
+
+                                       * After doing this, we can already see stuff going on with our data. For example, we have 2002 rows overall, this is the max size of the potential training plus validation datasets, since each row represents an image.
+
+                                       * When we load it in collab to shows a similar amount of rows. Although in the notebook it is 2000, rather than 2002.
+
+                                       * Before using it to train a model it is useful to explore the properties of the dataset. If you are the one who creates the labels you will already have a sense for the structure of the data.
+
+                                       * We start by looking at the label values. In Pandas we use value_counts() to get the counts of each value in the column.
+
+                                       * When we run the df label code, it shows us the labels of each image, so whether there is a human structure, human, or landscape, etc. in the image.
+
+                                       * Since there is a pipe separator in many of the columns, we don't get a proper count of the data; instead, we get combinations of labels.
+
+                                       * Of course, we want to see what the individual labels are.
+
+                                       * To make these individual columns, we have to export the column from the pandas DataFrame. We can do this by indexing the pandas column for labels and then using to_list( pandas method to convert.)
+
+                                       * We then have to split the pipe separator in order to access each label. We need to use a list comprehension (similar to a for loop). For this, we use split_labels to store the new list.
+
+                                       * Then take a slice of the list; now the labels are split into individual parts; now we will flatten the list into a new list
+
+Counting the Labels
+                                          * We have to get the frequencies of these labels; we can use the Counter class from the collections module.
+
+                                          * Counter code returns a Python dictionary with labels as keys, and the frequency counts as values.
+
+                                          * This will then allow us to see the frequency of the labels. label_freqs
+
+                                          * One of them has no label and is '' since it does not fit a noted label
+
+                                          * By using sum (label_frews.values), we can see the total sum of labels in the images in the overall collection of 2000 images. The tutorial is slightly different. For us, it is 2359 of 2000, compared to theirs, which is 2363 of 2002.
+
+                                          * The next step is to better understand them by visualizing them using matplotlib.pyplot as plt. This creates a bar chart.
+
+________________
+
+
+Loading Data
+For loading the data fastai library has a number of useful APIs we can use. For this, we will use a high-level API to keep things straightforward.
+                                             * For this, we have to load the fastai vision models.
+
+                                             * We're using df to load our data.
+
+                                             * Now we have to use similar code as the last part, with some changes.
+-terms working:
+
+                                             * bs = batch size; this is used to define how many data points should go into the batch. They use 32. Lower the size if you have less memory.
+
+                                             * label_delim (label delimiter), is used to split labels on the | symbol.
+
+                                             * Valid_pct (validation percentage: the amount we want to use as validation data.)
+
+                                             * The photos are the same size as the last ones.
+
+________________
+
+
+Viewing the Loaded Data
+                                                * In the last part, we used show_batch. Which allows you to preview the data and labels. We can pass figsize to control the size the images are. In the tutorial they are 15, 15.
+________________
+
+
+Inspecting Model inputs
+                                                * The model takes labels and data inputs. To help better understand the deep learning pipeline. We can see them in more detail. We use vocab for this.
+
+                                                * In this it uses four labels.
+
+                                                * Next since the data is made up of two parts, (input images and labels), we will store them in variables x and y.
+
+                                                * We check the type using python's type function.
+
+                                                * x is a tensorimage and y is a tensormulticategory.
+
+                                                * Next are len (x) and len (y), which are 32 by 32, which I am guessing is the batch size. The length represents items in one batch.
+
+                                                * After that is x[0] which is the first image in our batch in the format that it will be passed to the model.
+
+                                                * Then x 0 shape which is the number of channels RGB wise, the size by size; now that we inspected x we got to inspect y.
+
+                                                *                                                 * Y is also a tensor.
+
+                                                * After this we need to use the shape attribute.
+
+                                                * Now we can look at the first batch as a whole*
+
+Which leads to torch size (32,3, 224, 224), torch.Size (32, 4.)
+                                                   * This will be useful in verifying the data to see if it looks like it is supposed to look, for data preparation of the model. Now that we understand what it looks like, we have to maximise our dataset*
+________________
+
+
+Image Augmentations
+                                                   * This allows us to reduce the amount of training data being used in our model, so we don't accidentally overfit the model.
+
+                                                   * tfms helps with illustrating these augmentations.
+
+                                                   * The next line of code, i.e., photo_data, is the same as last time, but we add a new function, which is setup_aug_tfms, to create transformations*
+
+                                                   * We pass it into the batch_tfms parameter in the ImageDataLoader.
+
+                                                   * In this, item_tfms are applied to batches of the images (32 at a time), it is great to use because it is faster on the GPU*
+
+                                                   * In this, the same image is being manipulated in a variety of ways: zooms, rotations, etc. This allows us to transform the images, or augmentations* are good because they allow us to artificially increase the size of our training data*** IN THIS CASE ALL OF THE ALTERED IMAGES ACT AS NEW REPRESENTATIONS OF DATA
+
+                                                   * You want to make sure to include transformations that are actually likely to represent the real variations in the data.
+
+________________
+
+
+Creating a model
+                                                      * We now have to move on to our training loop. For this, the vision learner is brought back.
+
+                                                      * In part two, we are switching to the DenseNet model instead of the ResNet model. Just to show the ease of using different models.
+
+                                                      * We then again pass some metrics using F1ScoreMulti as the metric. We also pass in accuracy_multi.
+
+________________
+
+
+Training the model.
+                                                         * For this we run learn.lr_find which will with the process of the learning rate.
+
+                                                         * For the first round of training the model it crashed program, because it overused the RAM. For this I assume I have to decrease the Batch Size. If that still overuses it I will also decrease the pixels. In the tutorial, they recommended that you use 16 or 8, I will use 8.
+
+                                                         * I FORGOT TO CHANGE THE RUNTIME!!!!!!! So it was bottlenecking because it was using the CP
+
+                                                         * I was very quickly able to fix it after switching to GPU
+
+________________
+
+
+Fitting the Model
+                                                            * With this we are now ready to train the model. Before we used fine tune but for this we will fit_one_cycle
+                                                            * The output is similar to part 1 but the main difference is that we only get one set of outputs instead of the two in thals t example. We are no longer unfreezing the model.
+                                                            * Another difference is that we have different metrics* now is f1_score and accuracy_mulit, and the potential limitations is clearer in this example.
+                                                            * Further, we also get outputs for train_loss and valid_loss. It is calculated how wrong it is.
+After this we can change the values to see if the model is improving. This is done with learn.recorder.plot_loss()
+                                                            * In the graph we can see that compared to the previous model, we are not getting a good score
+                                                            * For this we have to see if unfreezing it will help the performance. Un freezing is updating the lower layers of the model add to slides.
+________________
+
+
+Saving Progress
+                                                            * Since it takes time and resources, we have to save our model. Since it's possible to overfit a model.
+                                                            * To save it we can use the save method and pass in the string value 'name' save point.
+________________
+
+
+Unfreezing the model
+                                                            * We can unfreeze the model to see if the lower layer improves the model's performance.
+
+                                                            * We do this by using Unfreeze on our learner. learn. unfreeze
+
+                                                            *                                                             * They note that after unfreezing, we should run lr_find again since the learning rate will be different. Note, we ran this earlier, but it is necessary to run it again in order to change the values. learn.lr_find is used for this
+
+                                                            * The plot is different this time.
+
+                                                            * Now we are going to train a model for a few more epochs.
+
+________________
+
+
+Investigating the results of our model.
+                                                               * To investigate the efficiency, we have to go to get_preds which will return the results of our model on the validation data.
+
+                                                               * We store them in y_pred and y_true.
+
+                                                               * For this, we will store them as predicted true.
+
+                                                               * Now we can explore the properties of both variables to get a better sense of what they are.
+-len(y_pred), len(y_true)
+
+                                                               * In this model, it is 600, 600, meaning they have a length of 60; this is expected since that is 30% of our total data set.
+
+                                                               * next y_pred(0) and tensor. This outputs the values in the dataset
+
+________________
+
+
+Exploring our Predictions using Scikit-learn
+Scikit-learn is a Python library for machine learning. Will will use metrics to look at our results.
+                                                                  * from sklearn import, so we are importing it into our program. We also pass an average.
+
+                                                                  * Then it's the f1_score for the y value. For my model, it is 0.5538* Different number in tutorial
+
+                                                                  * Then we can do a classification report to see how the model is performing
+
+                                                                  * This gives us a detailed picture of how our model is doing. this is the precision, recall f1score and support, which is the # of examples of the label in the dataset. Classification model accuracy in F1.
