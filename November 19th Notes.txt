@@ -1,0 +1,34 @@
+﻿This is a relatively short note since I was presenting this day.
+Elizabeth tutorial
+* Mahr: Working with Batches of PDF files, on topic modelling, Dariah topics explorer, maybe use?
+* Elizabeth notes that there are a lot of complications for Mac users; luckily I use Windows. It seems like with most tutorials, one of the versions, whether Mac or Windows, has a lot of issues with doing the tutorial; I am quite lucky that my own tutorial was used in Google Colab, so the version of my laptop did not matter as much as with other tutorials.
+* She notes that in her research it is suggested that we should be able to treat topic modeling as a method of discovery instead of evidence for the claims that we make. More about the response of our own interpretations of the topics. This is something to note for my own experiment since I will also be topic modeling.
+* Topic modelling is a data mining method for distant reading
+* Probabilistic and quantitative
+Discovering patterns, not independent evidence or meaning.
+* As historians, we decide the meaning of things, since the use of topic modeling is not qualitative, so we have to do the interpretation of the model, which does the heavy lifting regarding the topics.
+* Quantitative training can be useful
+* Working with batches of PDF files
+   * Apply OCR to PDFs in the terminal
+   * Extract embedded text from PDFs (turning PDFs into txt files)
+   * Combining them.
+   * First, we have to assess our PDFs
+   * For this, we need to know what is actually in our own corpus so that we can do an analysis afterwards.
+   * We have to install command-line tools and Homebrew, similar to Lydia's tutorial. I do not need to install Homebrew since I am using Windows; I am curious if there is an exe file that I can install online.
+   * Go to the Homebrew website and put it into the command prompt to install.
+   * It seems that Elizabeth had some issues with Dariah since it did not work properly on a Mac, mainly because it could not verify the main malware issues.
+   * The person who wrote the code uses Linux, so if you are on Windows, you have to install Linux, which I don't wanna do.
+   * We need to download 3.6. Specifically.
+   * The Daria repository.
+   * The author assumes that the person is using proghist.
+   * You need an input name and an output name.
+   * Now we can do the topic modelling and we can download the corpus that. Then we use mkdir case_study and cd case_study
+   * Then you put the files into the topic modeller, and we need to remove the 150 most common words.
+   * How easy is the tool to locate/access online?
+   * How intuitive is the interface
+   * Does it offer a visualization?
+   * Having justification questions in mind is important to bringing it to average consumers.
+   * Everything you are going to make is going to die
+   * Topic modeling in your browser.
+Reflection:
+I think that Elizabeth's tutorial is very useful, especially toward my own experiment; I feel as though Dariah might be useful to use, although I will have to find out what the process is for someone who uses Windows, although I'm sure it's somewhat similar. As for my own presentation, I was very nervous for some reason, but I am glad it was done. It was also pretty fun after talking to people about it. I'm not sure if I will do any image processing for my own experiment, but I am glad I was able to experience what it was like if I ever do that in the future with sources in my thesis research.
