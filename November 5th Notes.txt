@@ -1,0 +1,152 @@
+﻿NETWORKS
+* Where did the brick in Rome come from? Gelderland.
+* A lot of fuel was needed to maintain the complex system.
+* Some people would snap off the brick to collect the stamp of the bricks. Consular year. Networks.
+* Visual rhetoric can be important for networks and digital representations of history
+Wget
+Sadie tutorial
+* This is for the recursive retrieval functions for wget.
+
+* Downloading sources in bulk and seeing them offline.
+
+* We have to create a script that will generate URLs of all of the pages between the first and the last entry so that we can download them as jpg images.
+
+* First generate a list of URLs you want to use and download them.
+
+* Integer 1 is page one; integer 2 is page 80; you don't need all of the URLs for the range.
+
+* Add the print value to see what's going on
+
+* Copy and paste the URLs into a. txt
+
+* We have to save the file under a folder in our documents called LAC. This will be the same folder that we will save to Wget later on in the tutorial.
+
+* Save the file in a folder; same to save in wget.
+
+* Download everything in Windows
+
+* Don't have stuff in OneDrive; move to downloads instead; I have personally had a lot of issues with OneDrive this semester.
+
+* ./wget.exe means please run it
+
+* -i urls.txt - read all URLs
+
+* --no-parent stay within starting web folders
+
+* -r Follow links from those addresses
+
+* -nd save everything in current folder
+
+* -w 2 wait two seconds for request
+
+* --limit-rate=100k limit download speed to 100 kb/s
+
+* name file urls.txt don't add spaces
+
+* Ctrl + C = kill switch
+
+* upload to google collab
+
+* step 2 !wget -i"/content/Wget URL.txr"
+
+* We can now upload the txt file to Google Colab
+
+* Then we can !wget -i"/content/wget url.txt" in it in order to do it.
+
+* This tells wget to read the file and then to extract the url and download them as JPEGs
+
+* Also !zip downloaded_images.zip. jpg
+
+* This can be used when URLs are too complex or contain too many leading zeros.
+
+* It also allows you to download files based on their type.
+Kate
+
+* Making tabular data
+
+* Hold Shift and pg/up down to select the words you want to delete.
+
+* Now download Sublime Text
+
+* Then put in the cool expressions
+-~/1
+
+* (.+/) cool expression
+
+* Use /n~.+]
+
+* In the replace section, we put our cool expression and click the asterisk on the side.
+
+* Then we have to put in the expression, and we have to remember brackets.
+
+* We have to make sure to get rid of sentences without in them. ^ carrot in the square brackets means to look at what IS NOT within the brackets (the sentences with the ~)
+
+* Now that we have done this, we can see that there is a highlighted section in the words.
+
+* After this, we have to make sure to make the dates look pretty/
+
+* Kate mentions that this part can be a bit tricky, so be careful.
+
+* {0-9}4 it will find us four digits that are together.
+
+* If we add a comma before it, it will then search for the comma within the line.
+
+* Now we have to add commas.
+
+* For this, we then want to replace the word "to" with a comma.
+
+* In order to do this we can use \b to indicate that the beginning and the end of a word.
+
+* Then we replace to with a comma \b to
+
+* b then replace: ,
+
+* Also use fine: ~ replace to get rid of the squiggly line.
+
+* No page numbers, comma, date, and page number
+
+* /b then /b to /b replace with a comma
+
+* Messy lines; once we identify the lines, we can manually fix them
+
+* Now save as CSV; this is to create a spreadsheet
+
+* We have to go to cluster to clean the data
+
+* Now into Durings tutorial
+
+* Palladio analyzes relationships over time.
+
+* Step one is to load your CSV - verify special characters
+
+* It also allows you to see specific p e o p l e
+
+* CSV to verify special characters.
+
+* Then mapping, and we can see time.
+
+* Double-check that you have all the things: brackets etc.
+
+* With this, we can see the connections of the data and also map the data as well.
+
+Rules of thumb,
+   * Network stats are crafted assuming single-mode networks
+   * Bipartite should be projected into to two single
+   * Visualization of network analysis
+   * Sometimes a visualization can be powerful.
+   * If you can spot a relationship, and the structure is meaningful, then a network analysis is meaningful/
+   * K-partite
+   * K = Amount of connections
+   * The highest possible score for 5 people is 10. n=5 (5x5-5)/2 =10 node x node - node divided by 2
+   * triadic closure
+Useful common metrics
+   * Betweenness
+   * Modularity
+   * Flow-betweenness
+   * Degree
+   * Cliques
+   * Denisity
+   * Closeness
+First column sources, then target, then weight
+Reflection:
+I think that for the programs and tutorials this week, there might be a chance that I use Sadie's tutorial in the future if I want to scrape my own data online for my experiment. Although I may not need to use Kate's tutorial for my own experiment, I think that it was very awesome, especially being able to see everything mapped out at the end. It just depends on whether or not I fully commit to doing a topic model for my project or if a network analysis might be more useful for mapping out my data.
