@@ -1,0 +1,176 @@
+﻿* There is a platform called twinery, which can allow you to build individual narratives.
+Elenor presentation
+* What is R?
+
+* A programming language for statistical and data visualization
+Setting up the tutorial.
+
+* A basic understanding of networks and R for the prerequisites.
+
+* Colab is better than RStudio.
+
+* R uses packages that are in the tutorial.
+
+* For modding and social networks.
+
+* NdtvNetwork Dynamic Temporal visualizations
+
+* Renders temporal networks from movies
+
+* manuscripts, etc.
+
+* He adapted it into a unimodal network. Nodes are workshops/illustrators and edges are manuscripts
+
+* The dynamic data is a little more complicated.
+
+* Data now includes onset, terminus, and duration.
+
+* Onset censored and terminus censored; remove the first and last time stamp.
+
+* We have to switch to R in the Jupyter notebook.
+
+* It has to code for the static network.
+
+* Then you can upload the files to colab. And then remove strings as factors
+
+* Change the multiple as True rather than false.
+
+* Now we have a static network.
+
+* Part 3, now we have to work with the temporal data.
+
+* Make sure to start a new notebook and then change the runtime as well.
+
+* Next is to display time. , do not ignore the error.
+
+* Going to the new notebook should help.
+
+* We need to list the time parameters for each frame of the animation (start 1260 to 1300 moves in intervals of 1 year.)
+
+* We have to go to the folder that we were using.
+
+* Since it's a html it should open in your default browser.
+
+Part 4 metrics
+   * We have to display the rate of collaborations in a year. For this we have to plot the data.
+
+   * Next we have to "rolling betweenness centralization: " This might be different from what is in the tutorial.
+
+   * Forward to backward reachable sets.
+
+   * This is exclusive to temporal networks. and it measures how many nodes will be connected to a given node over time.
+
+   * In this case. can reflect impact.
+
+   *    * Now we can generate newworks in google colab.
+
+Knowledge graphs
+      * If a fact is not known then it is assumed to be false.
+      * OC transpo transpo train will surprise you.
+Open world assumption, if it is not known it can either be true or false.
+Close world assumptions.
+Nodes edges and properties.
+Each thing has qualities.
+      * The idea of representing knowledge with properties didn't exist before the internet.
+      * Specialized query filters.
+-Google is born; navigating the patterns of links can tell you about the things that are connected.
+      * Creating a new page, and in order to add new information to add new links to provide more information. This is Google's knowledge graph.
+
+      * Every time you have a query, you link knowledge to the overall knowledge path.
+
+      * Linked open data is grounded in identifiers that provide a unique ID.
+
+      * You can define your own vector through that space.
+
+      * If you take closed-world assumptions, you can take statements and drop them through a neural network and humans can handle 3 or 2 dimensions.
+
+      * It puts emphasis on chains of connections.
+
+      * The spaces of the things that we know, we can use this to explore these spaces to learn more.
+
+Settings, then pages
+After this, it will give you different options; click the markdown for GitHub Actions and the Deploy from a branch. No mucking about.
+There are a bunch of programs on Jamstack in order to make a website, a bunch of different options.
+         * Note that there is an online tutorial that can help with GitHub website building.
+
+         * https://github.com/Quinnjrowe/Quinnrowecoolwebsite
+
+         * Shawn has made an open notebook template
+
+         * You have to use this template.
+
+         * Images and files go in assets.
+
+________________
+
+
+Alex Tutorial
+Building a Digital Exhibit with collection builder
+The collection building is creating an exhibition with the Internet Archive.
+We are going to use the CBGH template, which has less software
+Use Markdown, which is then changed to the html format, and we can write in Markdown
+            * Prereqs
+
+            * -Knowledge of how to write in Markdown
+
+            * -Knowledge of how to manage a basic GitHub repository
+
+            * Experience with managing metadata
+
+            * We also have to have knowledge of CSV files in order to proceed.
+
+            * We have to explore the metadata
+
+            * On the Internet Archive, we have to go to the advanced search button, and then search for the digital objects that we are interested in.
+
+            * The next step is to highlight the search item that is required, which will have the date description, identifier, and publisher.
+
+            * After this, we have to choose the number of results that we want, and then of course we need a CSV file as the output format.
+
+            * Then we choose a number of results; select the CSV for this
+
+            * Then we have to clean and prepare the metadata
+
+            * It should be lowercase, have no spaces or special characters, and be unique for each item.
+
+            * You need the filename, title, and then format.
+
+            * We have to configure the data
+
+            * When editing for this, we have to drop the CSV file down
+
+            * Then go to settings and pages, deploy to the branch of the tutorial, then publish
+
+We then have to set up the collection builder
+               * Create or log in to a GitHub account.
+               * In order to set up CollectionBuilder, we have to first copy the template that is linked, which is on GitHub, and then we can create the repository on one of our accounts.
+               * For this it has to be set up to the public.
+               * On the repository, the main things that we will see are the Date, Layouts, and the Sass and Assets.
+The next step is to upload the metadata.
+               * For this, we have to click on the data folder and then import the metadata file; after this, we have to commit the changes.
+The fifth step of this tutorial is configuration.
+               * This is where CollectionBuilder learns to identify the file that you input.
+               * For this, we have to navigate to the _config.yml file and then change line 37.
+               * When we edit this step, we have to drop the CSV extension.
+Step 6 is to publish the site online.
+               * For this, we have to navigate to the settings and then go to pages, where we have to make sure to set it to deploy from branch and then main root.
+
+               * It can take a few minutes to change.
+
+               * We have to make sure that all of the files have the proper version in order to properly upload the website.
+
+               * After this, we can customize the home page.
+
+               * In this, we can add a logo and a banner image, which can be updated in the description box.
+
+               * We have to make sure to follow the path and edit the theme in a yml file in the data folder.
+
+We can also customize the front page content boxes.
+                  * For this, we have to edit home-infographic.html in the layout folder.
+                  * We can also customize the item page as well.
+                  * Another thing that we can do is we can configure the search and browsing experience for the user.
+                  * The next step of customization is to change the About page. For this, we have to go to the pages folder and then open the about.md file. Here we can still make changes in the About section of the website.
+                  * Lastly, we can configure the navigation.
+                  * To do this, we have to open the data folder, and then we can change the genres to match the metadata that is present.
+Reflection:
+I think that both of these tutorials are quite interesting, but do not think that either of them will be related to either my own thesis research or my experiment, since I am sticking with topic modeling. I do think that the collection builder was quite cool, and it might be fun to do something with that at some point if I continue to collect newspaper sources for my own thesis.
