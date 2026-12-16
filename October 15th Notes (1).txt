@@ -1,0 +1,46 @@
+﻿* It's exciting to be dable to share information with one an other, since it creates new opportunities of collaboration.
+   * On the other side, it also creates potential open pathways for critique, whether constructive or not. Also, there is a difference on what someone's identity is.
+* Also, issues with my own research since I will be working with names of real people who are either still alive or within living memory.
+* Why do historians and archaeologists decide to hoard their data/research?
+* The thing that you share does not have to be the data itself, but the tool that you create in order to analyze that data.
+* Tutorial for Nodegoat from Mieke
+* A database builder that someone can use.
+* A database is a container that organises certain structures. It must be searchable. Sorting etc.
+* Nodegoat is a database management system designed to support humanities researchers.
+* Pros: Useful program, version compatibility, permalinks and screencaps.
+* Cons: Doesn't fully explain the functions, skips over steps like identifiers, problems with the visualization tool at the end.
+* Project creation is under the management tab.
+* Then you set up object types under the model. Author and attributes. Name is for the object.
+* Next the object types have to be connected. Can be useful for mapping.
+* Step 2 out of order: objects must be further defined within the publishing house. They can be chronologically linked.
+* For step three we have to make sure that we connect object types to the project, which we will get markdowns in order to do so.
+* Step 2 again, we have to further define our objects, which then we add a sub-object to allow for objects with data and to display these objects chronologically.
+* Step 4 is to add your data objects. When you get to work, you can link the publishing house.
+* For this, Mieke suggest starting with the authors and then the publishing houses, since they are linked into the works.
+* We can just add another property; it makes things convenient.
+* Step 5: look at your beautiful data. After we display this, we can see all of the data that is included, such as the title, language of the first edition, date of publication, etc!
+* There will be issues with the program that you use; the important part is to try again after that happens.
+* The next step (6) is to visualize the data, which we can do in the settings tab of the settings bar of the main page.
+* Step 7: Nothing happens, and a 404 error pops up. This issue at this stage was that the objects that were used were not properly temporally or geographically linked, which should fix the issue the next time that we load the visualization of the data.
+* Step 8: Actually using the City data, connecting the files to the objects.
+* Subtypes have to be created on top of the object types.
+* Under reference is the object type.
+* Updating the data is the next step (step 9).
+* Step 10 fun.
+* The publishing house is on the map. It gives a global visualization.
+* You can add metadata and paradata to the particular objects that you want.
+* It allows for playing around with the program.
+* The tutorial is very much a prelim to the use of the program, to of course teach the individual how to properly use nodegoat.
+* A graph database is following the paths of which different situations are obtained.
+* They have not made a big impact in history yet. People have yet to realize that a spreadsheet is not a database.
+* How can this data help with research?
+* Finding patterns based on certain conditions.
+* Graph vs spreadsheets? What's the difference?
+* You can find relationships between objects, which is more compact. It also allows for more information in terms of properties. Conditions of the properties you're looking for.
+* Depends on how the data gets built. If a new questions comes up, you have to rebuild the database to figure out where the data fits in. More flexibility.
+* be rigorous.
+________________
+
+
+Reflection
+Honestly, this week's tutorial that Mieke presented seems like it can be a very useful thing to use as well as a lot of fun. I feel like this would be interesting in my own thesis research, but I'm not too sure if I need to since most of my research is concentrated in Hawai'i (Honolulu). But, seeing as though I am also working with sources that are on the mainland (specifically the West Coast) of the United States, it may be interesting to see what comes up after visualizing the data from my sources.
