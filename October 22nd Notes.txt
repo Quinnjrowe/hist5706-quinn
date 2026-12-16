@@ -1,0 +1,77 @@
+﻿* Two philosophies on how material gets online
+* Static websites; http, smp, ftp, etc. It goes multiple routes in order to send a file. Building a version of a document onto the receiver's computer. Simple tags. I.e., HTML, PHP. You build it once, and there is nothing to hack. You need security certificates; one of the companies started using generative AI.
+* Wget lets you see the underlying page.
+________________
+
+
+* Nathan - Population websites with API data
+* API - Application Programming Interface; used to access and distribute Open data
+* It allows for different software applications to communicate and share data
+* Within the tutorial, it resulted in the creation of a Web Service, which Nathan notes is pretty much what APIs are.
+* APIs offer a standardization of raw data and access methods, which allows the person/user to manipulate and customize the data on your local end.
+* Examples: a Ski resort website with weather updates, get the raw data from a weather app, but tailor it to a certain way such as skiing.
+* Websites offer both web pages and APIs
+* Nathan notes that the tutorial aims to make and populate a website with data obtained from another website and an API
+* Additionally, it provides a flexible strategy for customizing the presentation of the data
+* Things we learn within the tutorial: Basic HTML, PHPs and how to build any website that can display API query results of cultural heritage collections.
+* Populate a website to make a populate a website with data.
+* Provides general and flexible strategies for customizing data.
+* First Step: register for a Europeana API for a personal API key, not a project API key.
+* Next, install XAMPP (Free PHP development platform)
+* Next step: type into the search bar, and put in the search for API.
+* We have to use the url that is provided in the tutorial. In this we have to put wskey= in the url in order to be granted personalized access to this web address. We also have to put Query=London into the Europeana database, and our search keyword is London.
+* You get to see raw data or a data view. Very messy. Gotta expand into a data hierarchy.
+* Europeana always uses JSON.
+* We have to copy and paste the data into an online JSON viewer in order to view it more easily.
+* JSON is JavaScript Object Notation
+* Data in Curly brackets, name-value pairs, array represented in square brackets.
+* The data of users' interest is stored as items
+* We can see the raw datasets of Europeana, but it is not very convenient since we can only see the raw data. So for this we have to move away from the web browser and try to customize the data that we have.
+* Shows that the raw data can be organised and structured.
+* Next we have to use XAMPP and open the app folder.
+* Now make the PHP file and title it Helloworld. RTF File. .php.txt
+* always needs to be
+* It needs to be a plain text file and not an hph file.
+* We can see that it is starting to look like a website (it looks very cool so far)
+* We need to use PHP files with Europeana API
+* IN THIS php VARIABLES ARE REPRESENTED BY $ which is a tag.
+* This puts the term in the variable called it, then uses $it to refer to this word in the 2nd code line.
+* After we get a new PHP file we have to title it europeana_api and then paste the code that is provided in the tutorial.
+* Nathan notes that it is now time to get "funky"
+* Now that we have completed these steps, we want to make sure that the data is now readable, so we need to put it in a table.
+* After using the several lines of code that are provided in the tutorial, we then have JSON data that is organized in a table that has the title, data provider, external link and the thumbnail. It is very much looking like a website now!!
+* Error handling = specifying what should happen if an operation fails, essentially saying to display the data only when available
+* For the last part of the tutorial we have to make an API template based on the code that we have created earlier with the help of the tutorial.
+* We have to make a new text edit file titled API_Template.php
+* we have to input the previously used code.
+* And with this we should be able to change various types of JSON data!
+* The file needs to be configured.
+* Next we need a Harvard API key. Use the URL provided.
+* New text data file
+* An API is a structured series of methods to get the data that you want, lots of data all at once.
+________________
+
+
+Lydia - Automated Downloading with WGET
+* What's wget? Manages downloads. Crawls the web to download things. Makes local copies of websites.
+* It automatically downloads things through the command line
+* Crawls the web to download things
+* Makes local copies of the websites
+* Lydia notes that navigating online archives can be tedious and annoying, which is very true, so wget will save us some time on that process.
+* The command line doesn't know what wget is.
+* Installing Wget on Mac is a different process than on Windows; pretty easy on Windows.
+* Install Homebrew (not needed for W)
+* Now that we have wget installed, we can finally use it on the command line.
+* We need to make a directory folder, and then we can navigate to the directory.
+* Now we can download stuff in wget with the index.html file.
+* Put files you're downloading somewhere.
+* Now it is on our computers locally!
+* Specify it to only Shawn's website. Instead of the whole internet.
+* Sometimes you press Enter, and nothing happens.
+* The tutorial explains how to do things but not why.
+* Confusing manual.
+* More options for Mac users.
+* Do not accidentally bring down the entire Quebec Provincial Archives.
+* No instant gratification.
+Reflection:
+I think that Lydia's tutorial might be useful for both my experiment and my own research; since I am mainly working with the Ka Leo newspaper from the University of Hawai'i at Manoa archives, it might be handy to have all of the files on my computer locally by using wget. I had a harder time following Nathan's tutorial, but I think that it would also be useful in the future if I have to apply for an API key in order to access particular data.
