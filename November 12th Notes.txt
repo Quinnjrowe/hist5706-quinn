@@ -1,0 +1,104 @@
+﻿Laura, OpenRefine.
+* OpenRefine is an open-source tool written in Java
+
+* It's a tool for cleaning data
+
+* Fetch and parse data
+
+* URL queries and advanced API.
+
+* First, we have to download OpenRefine, the Java installer for Windows (since I'm a Windows user)
+
+* You have to make sure to run the application as an administrator.
+
+* Make sure to keep the black window up! The program will stop unless, since it's running OpenRefine in a virtual server, interacting with web browsers.
+
+* First, to fetch and parse data, you need the HTML links. A feed is what most sites used to use. Google killed it!
+
+* The link is in the tutorial, and CREATE THE PROJECT!
+
+* Add a column by fetching URLs
+
+* Now we have to extract what we need from the raw data
+
+* Select Fetch Column and add a column
+
+* DO NOT CLICK UNDO; it is not easy
+
+* We have to get the value; then we use ParseHtml
+
+* Then we look for the HTML file and select.
+
+* DON'T HIT OK YET!
+
+* New command value.parseHtml().select.("p")[37]
+
+* We want everything between 37 and -3 then slice the rest.
+
+* We have to set our parameters. All functions need brackets.
+
+* Add .join("I") to the code.
+
+* We want all in a row, we have to split multi valued cells. Make sure to use a unique character =..
+
+* 154 rows 154 sonnets.
+
+* Now we use value and parse HTml
+
+* Now want to select the html and select the p and what's inside of it.
+
+* You have to represent it with value.unescape('html'), which adds all of the spaces that are needed.
+
+* Each line needs to use the split function.
+
+* They cut the unnecessary white space.
+
+* Value.split("<br)
+
+* Then we have to join the lines. (Almost done)
+
+* Next we need to display characters and lines.
+
+* characters, value.length()
+
+* Then value.split(/\n/).length(l)
+
+* Then make it look pretty by reordering the columns.
+
+* Practical applications
+
+* Ex. URL Queries (EVIL) harvests data from Chronicle of America. JSON is for CPts not huaMSN
+Data cleaning
+
+Katrina Network Data with Python
+   * The data looks at the earliest group of the 17th-century Quakers, protestant christians.
+   * Their bios and the connection of each figure. They used this data set since the connections were strong between these people.
+   * The tutorial has knowledge-based assumptions, but if you don't, then it has tutorials.
+   * You need to have Python tutorials on tutorials.
+   * Go to Chocolatey on our computer and then make sure to install Python.
+   * Then we can install Python
+   * Run through the subline; the build system has to be set to Python.
+   * Set up nodes and edges
+   * Sanity check to print the nodes and edges.
+   * Then we have to make dictionaries in order to add the attributes to the graph
+   * Next, we have to visualize networks and create a metric
+   * Since the network is undirected, we are looking at the assumed symmetrical relationships.
+   * First, density: the ratio of actual edges in the network versus the possible edges for nodes in the network.
+   * density = nx.density(g)
+   * print ("network density:", density) For this tutorial, it's 0.24, which is a low density
+   * Path length to calculate the shortest pathway. Sources and targets are names of people.
+   * Then we have to find the diameter, which is the longest of all the calculated shortest paths.
+   * Next, we find the triadic closure Triangles between nodes.
+   * Centrality, which is the degree /hubs to, measures the important nodes. Highest degree of connections.
+   * Betweenness and Eigenvector.
+   * Next we have to look at modularity and communities, which is the relative density. It gives an overall score of how fractured your network is.
+   * Then export as a Gephi file
+   * When topic modelling, you have to tell the program how many buckets you think will be there. This will be done with the Topic modelling tool. It will give you a probabilistic answer. When we used an example of Toronto plaques, we saw there is a conservative view of public history.
+   * The topic modelling tool will build you a browser for the topic.
+   * If you go to the CSV, it will give you a different output
+   * The topic modelling tool can be useful, but it outputs data that is difficult; for the experiment, I have to set the parameters.
+   * Gensim, maybe preserve the different sizes of documents.
+   * Have to make sure to note why you are doing something
+   * You can see which topics are most frequent. The collab notebook can help. Term frequency.
+Reflection:
+Both of these tutorials seemed quite interesting, although I don't think I will be using either for my own experiment. Honestly, Laura's tutorial with OpenRefine seems quite daunting and difficult, so for my mental sake, I may avoid this for my experiment entirely. Out of both the tutorials, Katrina's seems like something that potentially could be useful for my own experiment, if I end up doing a network analysis.
