@@ -1,0 +1,129 @@
+﻿I should note that for a couple of the notes, since I wanted to include my experiment, unessay, and tutorial notes, I decided to combine some of the class notes that I took in order to stick to the 9 notes that are needed.
+* The translation of network analysis into a board game. Forvm: Trade Empires of Rome
+
+* Twitter before the bane of evil took over was a good place for the digital history sphere.
+
+* Serendipity - platforms - playfulness
+
+* For something to be serendipitous, it must be trigger-rich, with a lot of variety happening. The digital platform has to enable connections for a person. They are also watching the user in order to surface connections as well. Whether it's hashtags or recommended friends. Allow for exploration and lead to the unexpected.
+
+* Should we seek out serendipity?
+
+* Different layers of infrastructure that make it that way.
+
+* Historic England's website decided to stream all of the digitized images rather than giving the files, and since they've gone out of business, the links are broken.
+
+* Omeka and Mukurtu are programs that can help with discovery and digital sharing.
+
+* A platform/streaming is the metadata and stuff surronding an image or files that is one someone else's computer.
+
+* Theory of education mediated through the screen.
+
+* Playfulness and serendipity are a wayto pushback.
+
+* It doesnt depend on but is a hell of a lot more interesting with serendipity.
+
+* Redproducable: Same Data, same method, same result.
+
+* replicaible: Same method/approach with different data is it replicated? The it is credible.
+
+* Robust: Different analysis, same data.
+
+* Generalisable: Different Analysis, Different Data.
+
+* "It's okay to screw around"
+
+* This also allows for you to spot the bullcrap.
+
+* We are now extracting a zip file, I have no idea what to expect.
+
+* NEVER USE RM-RF
+
+* Everything is red, it will not open files.
+
+* Get-content is to open a file in order to see that you have the right stuff.
+
+* Select-Sting is like control F.
+
+* ATM Camera footage shows that the suspect is a tall male (at least 6')
+
+* Suspect left a wallet with a AAA, Delta SkyMiles and the local library card, and musuem of Bash History. Untracible.
+
+* New Zealand woman who left right before shooting blonde named Annabel.
+
+* I accidentally opened all of my computer files.
+
+* I have become slightly more digitally literate.
+
+* Line prompt > mynote.txt makes a note/overrides the information
+
+* Line prompt >> mynote.txt adds to the bottom.
+
+* Making code seem more complicated than it is was an intentional move in the 70s/80s, to push women out of the workspace.
+
+* CSplit cops the file up my the pattern. Topic model.
+
+* $i=0; (Get-Content pg2087.txt -Raw) -split '(?m)(?=^CHARLES DARWIN TO)'
+
+* Voyant is a good site where you can find patterns from files, or sound interpretation.
+
+* Stefan Sinclair was a big name in digital history.
+
+* Playfulness with language.
+
+________________
+   *    * The versions of digitized copies that you get online are reduced data versions of copies of books online.
+
+   * When you scan something, there is a whole life cycle to the data. You need to record the hardware, who did it etc. You need the metadata and then the paradate. The full cycle of humanities computing.
+
+   * A copy can be copious because it can generate it. It step is a huge mess to think about.
+
+   * The layer of metadata makes things finable and operable.
+
+   * OCR is not a neutral thing; you need to be correcting it and manipulating it for it to be useful.
+
+   * OCR has deep roots; the telegraph is invented in the 1840s.
+
+   * The invention of the multi-layer perceptron is an array of photo cells that reacted to the presence of light and dark. It would have multiple gates light up in order to equal the number that is shown.
+
+   * By learning the pattern of triggers to build a device, this was the creation of cheque readers.
+
+   * The legal industry drives these inventions.
+
+   * Showing how there were masses of newspapers being missed because the original digitized machine was calibrated to reading legal documents instead of newspapers.
+
+   * You can take any document and take a picture and get the result back.
+
+   * QI AN 28B meaning it has 28 billion. With thousands of humans ticking yes and no. Transcription reading is a solved problem.
+
+Gwen Tutorial
+OCR Optical Character Recognition
+      * The goal is to make an ordered data set. The data set splits all of the characters up with information.
+      * It's not cleaning up the text; it is more worried about the formatting.
+      * We use regular expressions which look for regualr patterns in the text.
+      * We can also do a lot of clean up formatting.
+      * When you can copy words from a prf and you can select the text it measn that someone used OCR on the document, if you can then it means that its just the image.
+      * We need to import the regular expressions.
+      * re = regular expression.
+      * The slash is a flag for regular expression.
+      * The first thing that we have to do is split up our text by pages, Gotta split up by page breaks.
+      * In theory regualr expression, by page break.
+      * We are using a Levenshtein distance. A similarity measurement.
+      *       * If you use a ! it will explode out of python in order to use another program. Called a bang. Acollab thing.
+      * Python had changed how it intearcts with regaulr expressions since tutorial.
+      * Had to add an R in order to deal with regualr expressions. R signals a raw regualr expression pattern.
+      * If you want to due stuff with regular expression is to insert things that make it find easy, making a patter nthat you will not find naturally in the document.
+      * Chunking up by charter
+      * The next step is to find and normalize Itailian summeries.
+      * Making a dictionary.
+      * Afterwards you have to assign footnotes.
+      * Then dates, pprint(charters) means pretty print, meaning that it prints as a format that makes it easy as a human to read.
+      * Using groq key we can
+      * Always keep things a simple as possible, and the most likely results.
+      * Use the collab and get a groq key to try it out.
+      * Tropy is a good software to organise scans.
+________________
+
+
+Reflection:
+After this weeks class and listening to Gwen's tutorial, I am honestly quite worried for my tutorial, since it seems like they can potentially have some issues. Of course, the point of the course as noted so far is to fail, so hopefully I can learn a few things going forward. Overall, OCR seems as though it can be very useful especially if you have a large array of texts to use. This might be something that I can look into going forward with my own research on Hawai'i.
