@@ -1,0 +1,238 @@
+﻿* For my experiment, I want to take multiple reddit forms and to compare what the main topics within the topic modelling would be. So for this, I want to take the gaming, anime, and comic subreddits to compare what the topics of those forums are.
+
+* I tried to upload the raw file to Voyant Tools, but I am realizing I probably need to take another step.
+
+* Shawn said something about wget so I think I will try that.
+
+* The next step will be setting up wget.
+
+   * After consulting Kate I think that I may also use mallet.
+   * Mallet setup
+   * I have installed the zip file of mallet as well as the Java Development Kit.
+
+   * Honestly, I'm not too sure if this is the best for my experiment, but it's worth a shot.
+
+   * I messed up at first because I forgot to unzip the mallet package; after that, I messed up the path for mallet.
+
+   * For this, I decided to reinstall everything, and I made sure to unzip it into my C: drive and to create the proper path environment for the command prompt.
+
+   * Giving me the wrong code intentionally :(
+
+   * I'm not great at using the command line
+
+   * Okay, so in order to use my own data, I have to change sample-data\web\de.
+
+   * So does this mean that I have to create a directory with the files I need? What format?
+
+________________
+
+
+      * I decided to try out Voyant Tools to get a sense of the potential topics that will be displayed, using the gaming subreddit.
+
+      * For this I made sure to download the information from GitHub from a CSV file and to see what the topics are.
+
+      * One of the issues that I have noticed is that since there are verbatim scraps from Reddit, they include the names and user numbers, which makes the topics seem very odd.
+
+      * I will play with them to see if they can be more coherent
+
+      * I have continued to play with the topics, and it is still incoherent for gaming. They are just common words, even though I have taken out more than 1000 common words
+
+________________
+
+
+I decided that I should try to compare the gaming Reddit with the comic Reddit with the same number of terms and topics to see if there is a difference.
+         * There is; the comic Reddit seems more readable with topics compared to gaming
+         * I compared it to anime, and either I am doing a horrible job at it or the fact that people are so colloquial does not help.
+________________
+
+
+I am going to try Dariah Topics DEI will train the model on the entertainment_movies file so that I can use the other three afterwards
+Mallet is now working; shoutout to Kate
+After going through and putting the data into Mallet, the documents are each about 2.5 million to 3.5 million words, with a total of 10.5 million words for topic modeling. It still is mostly incomprehensible.
+         * Now I want to try to scrape the data myself to see if there is a change in what happens.
+         * For this I am using Lydia and Sadie's tutorials in order to use Wget to scrape the data.
+         * After trying on the Reddit website, I have to get a developer API in order to scrape it.
+         * Reddit has officially gotten rid of personal use APIs so I cannot do it unless I apply for it. They killed json endpoints
+         * Another article says it's done.
+         * Actually they got rid of APIs last year and got rid of JSON endpoints this year
+         * 403 access forbidden
+________________
+
+
+Since trying to scrape for myself is a bust, I decided to play around with Voyant tools more and I created scatter plots for all of the subreddits within the data set to see what the most frequent terms were.
+         * There were a lot of interesting terms that showed up from it.
+         * Also, I thought it would be a good idea to topic modeling compared to something I'm more familiar with, so I used Voyant tools to look at my own thesis, and it was interesting.
+         * I used the term statehood a lot.
+________________
+
+
+After presenting my data to the last class, I realized that I have a lot of data, but I need to analyze the data that I have in front of me.
+Dr. Graham suggests that I look at the trend over time from the data set that I have, but upon further inspection, the data set that I have is from a 3-day post span with 88,000+ posts. The posts are from February 15th to the 17th of 2016. So, the posts themselves are quite old; however, I think for this I should just focus on the gaming Reddit posts to make things a bit more straightforward.
+With the three together as a comparison there was a total of over 225,000 posts from reddit compiled from the Anime, comic and gaming subreddits
+Background research for data analysis
+Jo, Wonkwang. “Possibility of Discourse Analysis Using Topic Modeling.” Journal of Asian Sociology 48, no. 3 (2019): 321–42. https://www.jstor.org/stable/26783835.
+pg. 322
+Wonkwang argues that topic modeling can be a way to measure key information regarding discourses in a reproducible way. Further, it has the potential to open a new chapter in discourse studies to complement traditional research methods.
+         * Text mining is something that is commonly used for marketing strategies in order to create a model for the consumer.
+pg 323
+"Emotions are expressed through language, but they are manifested in vague words which readers may have difficulty grasping the meanings and values of."
+pg. 324 language possesses a wealth of information, but since its form is not fixed but flexible, we have to use "Human flexible cognition" for exploration into it.
+         * I feel like this is also very true for Reddit posts, which can be connected to my project. The form of language on Reddit is very flexible and ever-changing. Some users use a higher register of language, while others have a more casual approach to their writing. Being able to decipher the topics despite these differences is the main challenge at play.
+pg. 326
+"A single human cannot possibly read all the hundreds of thousands of posts on Internet forums. If the goal of the study is to identify macroscopic or ‘overall’ trends, this becomes a fatal limitation."
+         * Very similar to my own project. Especially since the data set that I used has about 8000-10000 pages of posts of Reddit discussions.
+pg. 328
+         * The author is now talking about "text mining"; I'm curious what the difference is between text mining and topic modeling, or is it closer to data scraping?
+         * This goes more into it: "I, especially, believe that topic modeling methods not only have all the advantages of text mining mentioned above, but their logic and features are adequate for discourse analysis. There are three reasons for this: (1) Topics produced by topic modeling contain two important pieces of information that make up the concept of discourse, which are useful for measuring discourse; (2) topic modeling methods basically extract multiple topics from data text, which are suitable for understanding the nature and dynamics of discourse; (3) using various techniques that emerged after the Latent Dirichlet Allocation (LDA), the most commonly used topic model (Gerlach, Peixoto, & Altmann, 2018), an analysis that examines historical changes in discourse is also possible."
+--pg. 329 Topic Modeling and discourse analysis
+         * Topics that come out of topic modeling provide useful information when it comes to measuring discourse.
+         * In this, the author defines discourse as "a potential force that defines valid objects and subjects and determines the rational mode of connection between them"
+It should be noted that this is a definition based on Foucault. I suppose even in digital humanities, I cannot escape the grasp of Foucault :(.
+Pg. 331 "Topic modeling assumes that a set of documents is generated through a probabilistic process and aims to infer the probability structures behind the data."
+On the same page, the article has a mathematical formula based on Bayesian statistical inferences. I no longer like this article. Math should never be in a humanities article :(.
+pg 332-333
+         * The author argues that topic modeling implies two factors in which discourse can be expressed in language. Topic modeling can be used as an efficient and reproducible method of measuring discourse.
+On the next few pages, the author goes into why topic modeling can be efficient for discourse change. Which I do not know is entirely relevant to my project, but still worth reading.
+         * "by incorporating the publication time of documents into the structural topic model as a covariate, it becomes possible to estimate the weight and content changes of the topics over time. These techniques can help us to study historical changes in discourses." This is also something that is similar to my research. However, since the topics are mainly in the 3-day capture span, it will be hard to see a meaningful change within the topics themselves.
+--Limits on topic modeling pg 335-336
+         * Topic modeling does not utilize the information on relationships between words as much as would be ideal***
+         * Instead, it considers each document as a bag of words. So then it becomes more about co-appearance rather than relatedness.
+         * The author also mentions that sometimes topic modeling does not perform well, the example that the author mentions is short texts, which I think can also be related to my research since my topic modeling had a lot of problems, and that may be since each individual row in the csv files are short string of text since they are Reddit posts.
+         * Still, topic modeling can be useful.
+________________
+
+
+Next reading for research
+Greene, Derek, and James P. Cross. “Exploring the Political Agenda of the European Parliament Using a Dynamic Topic Modeling Approach.” Political Analysis 25, no. 1 (2017): 77–94. https://www.jstor.org/stable/26563293.
+**
+From the abstract, it seems as though this article is based on topics of voting behaviour in Parliament from 1999 to 2014. It will be interesting to see how topic modeling can be used in political situations.
+         * pg 78 It looks into thematic patterns in political speeches. The corpus is 210, 247 speeches from 1735 MEPs and 28 EU states in the mentioned period.
+         * By using this methodology, they argue that they can better understand speech-making behavior and its changes over time with different events.
+pg 79 "Topic models aim to discover latent semantic structure or topics within a text corpus which can be derived from co-occurrences of words across documents. "
+Similar to what the previous person was saying about Topic modeling.
+         * This article is not the first to use topic modeling to analyze political attention. There have been many models used to analyze politics in the last 15 years pg 79.
+         * For their method, they use an NMF approach.
+pg. 84
+         * Within their data, they were able to set out the terms as they change over time in terms of importance to the EU. For example, in Q1 of 2010 the main focus was the economy and financial strategies, which makes sense due to the aftermath of the 2008 housing market crash.
+pg. 88
+A lot of the main topics are euro crises post 2008. then there is the treaty reform following the 2001 Nice Treaty.
+We can also see issues with fisheries policies in the late 2000s
+Overall, this goes to show how useful topic modeling can be especially for historians. As someone who does political history, this might be beneficial to use in the future.
+Törnberg, Anton, and Petter Törnberg. “Combining CDA and Topic Modeling: Analyzing Discursive Connections between Islamophobia and Anti-Feminism on an Online Forum.” Discourse & Society 27, no. 4 (2016): 401–22. https://www.jstor.org/stable/26377259.
+This might be an older article, but I thought this would be relevant since it has to do with forum posts.
+Within this article the authors use a corpus of over 50 million posts to analyze Islamophobia in the posts
+pg. 402, in particular, they want to analyze the connections between anti feminism and Islamophobia in flashback.
+         * In particular, they use Critical discourse analysis and topic modeling.
+
+         * They also argue that social media needs to be discussed more when it comes to the reproduction of discursive power. This is something I should cite and link to my research in the podcast
+ Also, future research would be scraping the Reddit posts again, if that would be possible with the removal of private API keys, and comparing them to see if people have become more volatile in the Reddit discussions.
+
+         * Interestingly, they also make the argument that the notion of gender equality is commonly used to critique Islam.
+
+pg. 403
+As the global age changes, traditional media is being replaced by social media.
+"Social media builds upon interaction, communication, and networked individuals collaboratively sharing their narratives by creating and managing content. In this sense, the increase in social media usage thus also marks a shift from media consumers and passive observers to content creators."
+Quote in the podcast: it's true that, rather than being passive viewers within the media, the average individual has gained agency within their daily lives as media consumers, but with increased agency with social media comes an inherent responsibility to be responsible digital citizens, which is often not the case for everyone.
+pg. 405, their definition of topic modeling: "A topic is defined as a list of words with different assigned probabilities. The goals of topic modeling are that (1) the words from each document occur in as few topics as possible, while (2) each topic has as few words as possible."
+pg. 408
+            * After topic modeling, they made sure to analyze the top documents relating to the main topics, to identify the dominant discourses and to focus on the common discourses permeating through all of the topics together.
+pg. 409
+As I mentioned, it is interesting because they ended up using a much larger corpus than I did; they analyzed over 49, 491, 019 posts with over 948, 950 uses. This leads to about 15000-20000 posts per day based on the time period they looked at.
+pg. 410, when they went through, they ended up using a lot more stopwords related to slang and conjunctions, which I should have considered.
+pg. 411 A lot of their terms are related to feminism and Islam.
+pg. 413, based on their analysis of the data: "What is apparent here is an idea of an immanent essence of female oppression within Islam. Muslim countries are presented as strong patriarchies characterized by gender inequality, which is seen as a foundational pillar of Islam, and thus in direct opposition to feminism and gender equality."
+This is interesting, and it shows what can be attained from topic modeling through these posts.
+Also different topics related to different issues surrounding Islamophobia, for example, sexual assaults in Sweden etc.
+pg. 416
+From further digging, they concluded in their data analysis
+"This indicates that users who were explicitly discussing feminism were, in general, not also inclined to discuss Islam, Muslims, or immigrants.8 However, users discussing sexual assault and rape (T41), children, family issues, and abortion (T30), and veil/burqa and discrimination (T53) are in fact to some extent also discussing both feminism and immigrants, Muslims and Islam"
+There was an indirect connectedness to it so they were able to determine that there was a connection to the online discussion of feminism and Islam.
+________________
+
+
+Outline and loose script for podcast
+**For this first part it is important to talk about the other work that other scholars have done when it comes to topic modeling overall as well as being able to define topic modeling. 
+I will start out by explaining topic modeling and its limitations from Wonkwang’s research, through his own definitions of it. 
+Note that they note three strengths of topic modeling over text mining. 
+“(1) Topics produced by topic modeling contain two important pieces of information that make up the concept of discourse, which are useful for measuring discourse; (2) topic modeling methods basically extract multiple topics from data text, which are suitable for understanding the nature and dynamics of discourse; (3) using various techniques that emerged after the Latent Dirichlet Allocation (LDA), the most commonly used topic model (Gerlach, Peixoto, & Altmann, 2018), an analysis that examines historical changes in discourse is also possible”
+So in this sense we can see that topic modeling can be a useful tool for figuring out particular discourse of a topic. 
+Tornberg and Tornberg define topic modeling as. 
+A topic is defined as a list of words with different assigned probabilities. The goals of topic modeling are that (1) the words from each document occur in as few topics as possible, while (2) each topic has as few words as possible.
+Now that we have seen what the benefits are, we also have to see the limitations.
+Topic modeling does not utilize the information on relationships between words as much as would be ideal***
+            * Instead, it considers each document as a bag of words. So then it becomes more about co-appearance rather than relatedness.
+
+            * The author also mentions that sometimes topic modeling does not perform well, the example that the author mentions is short textS. 
+
+Mention these limitations, and why this can be apparent for the data I used in my own experiment. 
+—
+Now that we have a bit of a feel for what topic modeling is and how it is useful, we will look into two case studies of it being used to analyze online and political discourse. 
+               * In Greene and Cross, they topic model in order to analyze a corpus of 210, 247 EU speeches from 1735 MEPs and a total of 28 EU states. 
+From the data they collected, they were able to determine that there were trends with each quarter of each year, and by getting topics from their speeches, we can see how these specific trends change over time and with events. 
+For example, in 2008 - 2010, there was a focus on the economy and financial crises, which makes sense after the 2008 economic crash from the American housing market. 
+Another example is that in the early 2000s there were issues with fisheries which are related to the 2001 Nice Treaty. 
+This goes to show that Topic modeling is not exclusive to stuff that is online. Instead, we can get a better sense of political trends by using this methodology on speeches and political documents. Something I can think about for my own research. 
+—
+The other case study was done by Tornberg and Tornberg in which they analyzed a corpus of nearly 50 million social media posts from close to a million users.
+They did a critical discourse analysis and topic model to argue that social media needs to be further discussed when it comes to the production or reproduction of discursive power. Since it has become even more influential than traditional media. 
+Quote, “Social media builds upon interaction, communication, and networked individuals collaboratively sharing their narratives by creating and managing content. In this sense, the increase in social media usage thus also marks a shift from media consumers and passive observers to content creators."
+Most of the research was done a decade ago, and this can even more be said with the fact that social media has become even more influential over perspectives and politics. 
+After topic modeling the corpus they had, they were able to note that people who were discussing feminism were not inclined to discuss Islam or immigrants, but if they were chatting about children, family issues and abortion, then it would be discussed.
+Therefore, there was a correlation between a connectedness of feminism and Islam. 
+—
+Now it is time to talk about my own data collection and process. 
+The main corpus that I used for the experiment was a collection of Reddit posts in the gaming subreddit, to see what the potential topics that would emerge would be. 
+The corpus was collected in a 3-day span, from February 15th to 17th, which included 88,283 posts. 
+As a point of comparison, the CSV from the anime and comic subreddits was also collected and placed into a file. 
+My hypothesis for this experiment was that there were going to be some underlying terms that would emerge from the gaming subreddit that would be showing the underlying sexism, racism of homophobia that is commonly prevalent within the gaming community online.
+The first software that was used was Voyant Tools, which was the easiest software to use with topic modeling, and was also good for visualization. 
+The first round of topics that was produced was 15 topics with 6 terms on each topic. 
+Many of the topics were focused on video games, which I had not expected. 
+For example, topics include punch, nerd, time, tried, luigi, nice. 
+Kick, man, tell, damn, turn, install.
+From these topics we can see that much of the focus is on game mechanics and installations. 
+—
+In order to get a change in the topics, it was important to add more stop words from an online source that included more than 1000 stop words. 
+After doing this, I also changed the number of terms to 5.
+Some examples of the topics I got were “Game home ring new use” and “kick play punch yes games”
+Even after the changes, it was difficult to decipher what each of the topics were since it was so broad. I assumed that it had just looped all of the commonly used terms into individual topics. 
+—
+Since Voyant was not giving me the best array of topics, I decided that the best course of action would be to switch to Mallet, to see if there was an inherent difference with the topics produced compared to Voyant. 
+After installing and figuring out Mallet, with the corpus I created 20 topics, each with 20 terms. 
+From this experience, it is clear that Mallet did a better job at refining topics than Voyant tools, since the topics were more decipherable. 
+For example, “hours quest full version bit boat throw bad hope minutes settlement wan problem flying color goal bugs beginning found round” it is clear here that users are talking about issues and mechanics in a game, there are most likely talking about Fallout 4, which makes sense since it was released a couple of months prior to the time frame of this data. 
+Another example: “things work dark call time small super enemies account angle person release glass happen working difficulty seconds general impossible heart.” Here we can see another game discussion; going based on the context clues, we can tell they are most likely talking about Rainbow Six Siege, which was also recently released here. 
+Last example, “gaming fallout fuck level hard mission find real feel buy move shoot high free thing car boss shit side kart”: We can see a more direct view of Fallout here, where people are complaining about boss fights and the difficulty of the game.
+From these topics we can really see what the main games up for discussion are by reading between the lines.  
+—
+Although Voyant tools had issues with the creation of topics themselves, what they do well is creating a visualization of the terms used within the corpus. 
+From these we also see a trend that is similar to the topics that were produced in Mallet. In particular, one of the most frequently mentioned games in the 3-day span was Fallout, which makes sense since it was 3 months into launch. 
+—
+With Mallet, as a point of comparison, I decided to take 3 more subreddits and to create one large corpus to topic model. As a result (and as expected), it each subreddit once divided into different topics. 
+For example, “anime entertainment episode https http good series show myanimelistnetanime season episodes wwwyoutubecomwatch watching people character part reddit jpg guy shows”. It is clear that this is a topic that was mainly derived from the r/anime subreddit, since they mention it; they are also talking about episodes and MyAnimeList, which is a forum for anime fans (also maybe worth scraping in the future). 
+Another example: “comicbooks entertainment deadpool great book comics issue man story good series comic art pretty lot issues wars spiderman run week”. It is clear here that this is a topic that was derived from the comics subreddit. 
+—
+For this experiment, I wanted to scrape my own data from Reddit in order to do a comparison to see what the difference in trends would be, and what games people were talking about. Unfortunately, this section of the experiment was a failure. 
+In order to do this, I installed and used wget in order to scrape the data from Reddit. When I first used the URL from the gaming subreddit, I was met with an error; upon further investigation, it was clear that the website had blocked my access, so I had to go through and try to get an API key. 
+In order to do this, I needed to switch my own Reddit profile to a developer account (luckily, I rarely use Reddit, mainly for gaming strategies and tutorials), and I needed to apply for an API key. 
+Unfortunately, this did not work, and I was met with an error. After digging deeper into the issues, I learned that Reddit had changed its policies this year and has completely gotten rid of private API keys. Rather than being able to gain easy access to the key, you now have to apply online for the key, and many users note it can take several months to hear back.
+—
+After the failure to scrape my own data, I thought that the best course of action was to analyse the data that I have even more. For this I used Network Navigator to create a network of the users in the gaming subreddit, to see what connections would come up.
+Of course, the CSV file that is provided from the data set is incompatible with use in the navigator. It was necessary to convert it to a Google Sheet and to manually delete all of the additional information that was included (i.e., the text, timestamp, etc). The two columns that made the most sense to keep were the username and user ID to see what connections within the subreddit are. 
+The biggest issue with using the Network Navigator was that it had a very difficult time processing the corpus since it was so large. 
+The metrics that came out was 3394 nodes, 1784 total edges, 1.0513 Average degree, 0.0002 density, 1610 components, 1.80 average path length, 1610 communities and 0.9993 modularity.
+Within the force layout visualization, we can see a clearer image of the connections. Most of the users had 1 connection, which makes sense, since it is most likely a user replying in a thread. However, there were a few outliers within the data. 
+The user with the most connections was named PillowTalk420, who had 9 connections in total. This means that this user was very active within the gaming subreddit during the 3-day span of the corpus. 
+From it is clear that there are a lot of small connections to users, which can be assumed is caused by their specific nature that reddit is used regarding threads and replies. 
+—
+Summary and future research
+Overall, it is clear through the use of topic modeling that we are able to see the common gaming trends over a large corpus of data. In this case, we were able to look into what the most popular game was at the time, and the common conversations people in the gaming subreddit were having, whether it was level design, issues, bugs, etc. In this case, Fallout was by far the most talked-about game, which makes sense, seeing as it took place over a 3-day span, three months after its release.
+For the future, it would be interesting to take a larger corpus and to compare what the different trends within the subreddit are over the span of a few years. 
+Additionally, since it has become very difficult to scrape Reddit, another potential avenue for research would be looking into forum posts on MyAnimeList, which is another forum website that can have interesting or problematic conversations.**
+________________
+
+
+Now that I have finished recording and editing my podcast/unessay, the next step is to create a GitHub website in order to display the information.
+For a lot of this, I am using the github doc guides to learn how to do this.
+The first step is to go make a website and use Jekyll to do so.
+               * After doing this ,I went back to the lesson on the 3rd of December and remembered that I can change this in the readme file. So, I am adding screenshots and my podcast via that method.
